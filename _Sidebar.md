@@ -1,11 +1,11 @@
 [[Home]]
 
 ### Datapacking
-[[Configured Cow Types]]
+[Configured Cow Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Configured-Cow-Types-(Datapacking))
 
-[[Flower Types]]
+[Flower Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Flower-Types-(Datapacking))
 
-[[Mushroom Types]]
+[Mushroom Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Mushroom-Types-(Datapacking))
 
 ### API
 TODO
