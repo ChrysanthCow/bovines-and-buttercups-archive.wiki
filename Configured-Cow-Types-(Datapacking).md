@@ -8,7 +8,7 @@ You are able to add your own configured cow types through adding JSON files to t
 ### JSON Schemas
 
 <details>
-<summary><h3>Common Configured Cow Type Fields</h3></summary>
+<summary><h4>Common Configured Cow Type Fields</h4></summary>
 
 | Field | Type | Default | Description |
 |---|---|---|---|
@@ -21,7 +21,7 @@ You are able to add your own configured cow types through adding JSON files to t
 </details>
 
 <details>
-<summary><h3>Moobloom Cow Type</h3></summary>
+<summary><h4>Moobloom Cow Type</h4></summary>
 
 | Field | Type | Default | Description |
 |---|---|---|---|
@@ -30,7 +30,7 @@ You are able to add your own configured cow types through adding JSON files to t
 
 
 <details>
-<summary><h3>Mooshroom Cow Type</h3></summary>
+<summary><h4>Mooshroom Cow Type</h4></summary>
 
 | Field | Type | Default | Description |
 |---|---|---|---|
