@@ -11,7 +11,7 @@ You are able to add your own configured cow types through adding JSON files to t
 | `type` | [[Cow Type\|Cow Type (Data Type)]] | | Defines what cow type the configured cow type is, this affects what entities the cow type can apply to as well as the fields to add to this JSON. Acceptable types in the base mod include; `bovinesandbuttercups:moobloom`, `bovinesandbuttercups:mooshroom`
 | `loading_priority` | [[Integer\|Integer (Data Type)]] | `0` | Defines the order at which this Moobloom will load, higher values will be loaded later than lower ones.
 
-### Optional Fields
+### Provided Cow Types
 
 <details>
 <summary><h3>Moobloom Cow Type</h3></summary>
