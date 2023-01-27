@@ -1,3 +1,8 @@
+```
+NOTE
+This page is unfinished and needs to be updated. I'll be doing this within my spare time so don't expect it to be updated immediately.
+```
+
 **Configured Cow Types**
 Configured Cow Type files in Bovines and Buttercups are how Moobloom Types are added to the game and Mooshroom Types can be added to the game. They are mostly reloadable through the `/reload` command with the exception of natural spawn logic being handled upon world startup.
 
