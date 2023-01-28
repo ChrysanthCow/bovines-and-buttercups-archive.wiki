@@ -6,7 +6,7 @@
 ### Datapacking
 
 #### Resources
-[[Moobloom Texture Guidelines]]
+[[Moobloom Texture Walkthrough]]
 
 #### Server Data
 [[Data Types]]
