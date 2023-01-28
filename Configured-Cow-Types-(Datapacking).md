@@ -2,7 +2,7 @@
 **This page is unfinished and needs to be updated. I'll be doing this within my spare time so don't expect it to be updated immediately.**
 
 ### Configured Cow Types
-Configured Cow Type files in Bovines and Buttercups are how Moobloom Types are added to the game and Mooshroom Types can be added to the game. They are mostly reloadable through the `/reload` command with the exception of natural spawn logic being handled upon world startup.
+Configured Cow Type files in Bovines and Buttercups are how Moobloom Types are added to the game and Mooshroom Types can be added to the game. They are reloadable through the `/reload` command with the exception of natural spawn logic being handled upon world startup, I would recommend restarting the world if you're changing natural spawn logic, otherwise cows may be spawning in the wrong place.
 
 Custom textures for configured cow types as well as configured cow type grass backs must be added through a resource pack. These textures must be located at `assets/<namespace>/textures/entity/cow`, `assets/<namespace>/textures/entity/bovinesandbuttercups`, or any subdirectories found in these folders.
 
@@ -30,13 +30,13 @@ You are able to add your own configured cow types through adding JSON files to t
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this Moobloom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/moobloom/<path>.png`.
-| `flower` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flowers on its back as an adult.
-| `bud` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flowers on its back as a baby.
+| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this moobloom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/moobloom/<path>.png`.
+| `flower` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flower layer on its back as an adult.
+| `bud` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flower layer on its back as a baby.
 | `color` | [[Color\|Color (Data Type)]] | | Defines a color used for this moobloom's nectar (of which is desaturated) and successful breeding particles.
 | `back_grass` | [[Back Grass\|Back Grass (Data Type)]] | `{ "texture_location": "bovinesandbuttercups:textures/entity/bovinesandbuttercups/moobloom/moobloom_grass.png", "grass_tinted": true }` | Defines a grass texture that is overlayed over this moobloom, and whether that texture is tinted like the grass of the biome that this moobloom is currently in.
 | `nectar_effect` | [[Mob Effect\|Mob Effect (Data Type)]] | *optional* | If set, this is the mob effect that is referenced for this Moobloom's nectar's Lockdown effect as well as the duration of the nectar.
-| Breeding Conditions | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby moobloom of this type.
+| `breeding_conditions` | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby moobloom of this type.
 
 ## Example
 ```json
@@ -51,16 +51,28 @@ You are able to add your own configured cow types through adding JSON files to t
     "model_location": "example:bovinesandbuttercups/poppy_bud"
   },
   "color": "#ec302b",
+  "spawn_biomes": "minecraft:plains",
+  "natural_spawn_weight": 1,
   "nectar_effect": {
     "effect": "minecraft:night_vision",
     "duration": 7200
   },
   "breeding_conditions": {
-    "includes_associated_blocks": true
+      {
+        "block_states": [
+          {
+            "Name": "minecraft:rose_bush",
+            "Properties": {
+              "half": "upper"
+            }
+          }
+        ]
+      }
+     "includes_associated_blocks": false
   }
 }
 ```
-
+This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome with a random weight of 1. This Moobloom can be bred for by having a rose bush within a radius of the parents, the associated blocks (Poppy and Potted Poppy) are not considered for breeding.
 
 </details>
 
@@ -70,6 +82,12 @@ You are able to add your own configured cow types through adding JSON files to t
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this Mooshroom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/mooshroom/<path>.png`
+| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this mooshroom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/mooshroom/<path>.png`
+| `mushroom` | [[Mooshroom Mushroom Type\|Mooshroom Mushroom Type (Data Type)]] | | Defines a blockstate, model location or mushroom type that this mooshroom will use for the mushroom layer on its back as an adult.
+| `color` | [[Color\|Color (Data Type)]] | *optional* | Defines a color used for this mooshroom's successful breeding particles.
+| `back_grass` | [[Back Grass\|Back Grass (Data Type)]] | `{ "texture_location": "bovinesandbuttercups:textures/entity/bovinesandbuttercups/mooshroom/mooshroom_mycelium.png", "grass_tinted": false}` | Defines a grass texture that is overlayed over this mooshroom, and whether that texture is tinted like the grass of the biome that this moobloom is currently in.
+| `can_eat_flowers` | [[Boolean\|Boolean (Data Type)]] | `false` | Defines whether a mooshroom can eat flowers or not, of which allows it to create suspicious stew after you do this.
+| `breeding_conditions` | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby mooshroom of this type. 
+| `vanilla_spawning_hack` | [[Boolean\|Boolean (Data Type)]] | `false` | Decides whether mooshroom should spawn in mushroom islands, drawing their `bovinesandbuttercups:mooshroom_type` component/capability from their vanilla `Type` tag. Only the `bovinesandbuttercups:red_mushroom` configured cow type should be setting this to `true`, load over that configured cow type using a `loading_priority` field if you'd like to remove vanilla mooshroom spawning altogether.
 
 </details>
