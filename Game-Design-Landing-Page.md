@@ -1,7 +1,7 @@
 ### Why was this page made?
 This page was created to give you all a bit of a starting point to explain how I design my Moobloom types, these are more guidelines rather than a guide, ultimately how you design them is up to you and what your pack is trying to achieve.
 
-### Why did you create custom flowers?
+### Custom Flowers over Pre-existing Flowers
 Moobloom flowers are entirely new for many reasons, here's a few that I can list.
 1. The sense of discovery is a huge part of this mod's game design, therefore it's important to have custom flowers that a player can find.
 2. To be more unique from the crowd.
@@ -16,3 +16,8 @@ Nectar was made under the idea that cows have items that link to potion effects,
 
 ### Why did I choose the nectar effects that I did?
 Moobloom Nectar effects were chosen based on being effects that you'd want to either prevent or extend the duration of, as well as making sure that it didn't break any balance (which is why Resistance and Slowness are generally mob effects to avoid allowing the extension of, this is because of Turtle Master).
+
+### Resistance and Slowness and why certain effects are not great for the Bowl of Nectar
+Slowness was implemented for the mod initially for the Snowdrop under the idea that it'd help with Strays, then I realised that Turtle Master existed and had to scrap it.
+
+Resistance and Slowness are not a great match for the Bowl of Nectar because of the Potion of the Turtle Master requires both to be present at the exact same time. Either you prevent the slowness from applying, or you extend resistance as soon as the slowness runs out. Either way, both will end up being a broken combo. This also applies to modded effects that have a balancing factor, be careful what you choose to include as a nectar effect.
