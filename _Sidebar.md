@@ -1,13 +1,20 @@
 [[Home]]
 
+### Design Notes
+[[Landing Page]]
+
 ### Datapacking
-[Data Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Data-Types)
 
-[Configured Cow Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Configured-Cow-Types-(Datapacking))
+#### Resources
+[[Moobloom Texture Guidelines]]
 
-[Flower Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Flower-Types-(Datapacking))
+#### Server Data
+[[Data Types]]
 
-[Mushroom Types](https://github.com/MerchantPug/bovines-and-buttercups/wiki/Mushroom-Types-(Datapacking))
+[[Configured Cow Types\|Configured Cow Types (Datapacking)]]
+
+[[Flower Types\|Flower Types (Datapacking)]]
+
+[[Mushroom Types\|Mushroom Types (Datapacking)]]
 
 ### API
-TODO
