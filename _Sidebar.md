@@ -6,6 +6,8 @@
 ### Datapacking
 
 #### Resources
+[[Resource Pack Information]]
+
 [[Moobloom Texture Walkthrough]]
 
 #### Server Data
