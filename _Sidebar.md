@@ -1,7 +1,7 @@
 [[Home]]
 
 ### Design Notes
-[[Landing Page]]
+[[Landing Page\|Game Design Landing Page]]
 
 ### Datapacking
 
