@@ -18,5 +18,3 @@
 [[Flower Types\|Flower Types (Datapacking)]]
 
 [[Mushroom Types\|Mushroom Types (Datapacking)]]
-
-### API
