@@ -14,7 +14,7 @@ You are able to add your own configured cow types through adding JSON files to t
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `type` | [[Cow Type\|Cow Type (Data Type)]] | | Defines what cow type the configured cow type is, this affects what entities the cow type can apply to as well as the fields to add to this JSON. Acceptable types in the base mod include; `bovinesandbuttercups:moobloom`, `bovinesandbuttercups:mooshroom`
+| `type` | [[Resource Location\|Resource Location (Data Type)]] | | Defines what cow type the configured cow type is, this affects what entities the cow type can apply to as well as the fields to add to this JSON. Acceptable types in the base mod include; `bovinesandbuttercups:moobloom`, `bovinesandbuttercups:mooshroom`
 | `loading_priority` | [[Integer\|Integer (Data Type)]] | `0` | Defines the order at which this Moobloom will load, higher values will be loaded later than lower ones.
 | `spawn_biomes` | [[Tag Resource Location\|Tag Resource Location (Data Type)]] | *optional* | Defines which biome(s) that this configured cow type will spawn in.
 | `natural_spawn_weight` | [[Integer\|Integer (Data Type)]] | `0` | Determines the spawn chance `weight/total weight` when compared to other cow types of the same `type` that also apply to the current biome when selecting a random configured cow type.
@@ -34,6 +34,8 @@ You are able to add your own configured cow types through adding JSON files to t
 | `back_grass` | [[Back Grass\|Back Grass (Data Type)]] | `{ "texture_location": "bovinesandbuttercups:textures/entity/bovinesandbuttercups/moobloom/moobloom_grass.png", "grass_tinted": true }` | Defines a grass texture that is overlayed over this moobloom, and whether that texture is tinted like the grass of the biome that this moobloom is currently in.
 | `nectar_effect` | [[Mob Effect\|Mob Effect (Data Type)]] | *optional* | If set, this is the mob effect that is referenced for this Moobloom's nectar's Lockdown effect as well as the duration of the nectar.
 | `breeding_conditions` | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby moobloom of this type.
+
+---
 
 ## Example
 ```json
@@ -86,5 +88,43 @@ This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome w
 | `can_eat_flowers` | [[Boolean\|Boolean (Data Type)]] | `false` | Defines whether a mooshroom can eat flowers or not, of which allows it to create suspicious stew after you do this.
 | `breeding_conditions` | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby mooshroom of this type. 
 | `vanilla_spawning_hack` | [[Boolean\|Boolean (Data Type)]] | `false` | Decides whether mooshroom should spawn in mushroom islands, drawing their `bovinesandbuttercups:mooshroom_type` component/capability from their vanilla `Type` tag. Only the `bovinesandbuttercups:red_mushroom` configured cow type should be setting this to `true`, load over that configured cow type using a `loading_priority` field if you'd like to remove vanilla mooshroom spawning altogether.
+
+---
+
+## Example
+```json
+{
+  "type": "bovinesandbuttercups:mooshroom",
+  "mushroom": {
+    "mushroom_type": "example:red_truffle"
+  },
+  "thunder_conversion_types": [
+    {
+      "type": "example:green_truffle",
+      "weight": 1
+    },
+    {
+      "type": "example:blue_truffle",
+      "weight": 2
+    }
+  ],
+  "spawn_biomes": "minecraft:plains",
+  "natural_spawn_weight": 1,
+  "color": "#9a0810",
+  "can_eat_flowers": true,
+  "breeding_conditions": {
+    "predicates": [
+      {
+        "blocks": [
+          "minecraft:red_glazed_terracotta",
+          "minecraft:orange_glazed_terracotta"
+        ],
+        "operation": "and"
+      }
+    ]
+  }
+}
+```
+This example adds a Red Truffle Mooshroom that spawns in the `minecraft:plains` biome with a random weight of 1. It will turn into either a Green Truffle Mooshroom (1/3 chance), or a Blue Truffle Mooshroom (2/3 chance) upon being struck by lightning. It is able to eat flowers and can be bred by having Red Glazed Terracotta and Orange Glazed Terracotta near the parents upon breeding.
 
 </details>
