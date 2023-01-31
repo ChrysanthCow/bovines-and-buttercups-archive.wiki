@@ -125,6 +125,6 @@ This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome w
   }
 }
 ```
-This example adds a Red Truffle Mooshroom that spawns in the `minecraft:plains` biome with a random weight of 1. It will turn into either a Green Truffle Mooshroom (1/3 chance), or a Blue Truffle Mooshroom (2/3 chance) upon being struck by lightning. It is able to eat flowers and can be bred by having Red Glazed Terracotta and Orange Glazed Terracotta near the parents upon breeding.
+This example adds a Red Truffle Mooshroom that spawns in the `minecraft:plains` biome with a random weight of 1. It will turn into either a Green Truffle Mooshroom (1/3 chance), or a Blue Truffle Mooshroom (2/3 chance) upon being struck by lightning. It is able to eat flowers and can be bred by having Red Glazed Terracotta and Orange Glazed Terracotta near the parents upon breeding or by having a Red Truffle or an equivalent block nearby.
 
 </details>
