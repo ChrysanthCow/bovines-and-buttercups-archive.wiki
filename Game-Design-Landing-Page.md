@@ -15,7 +15,7 @@ Moobloom textures are not simple recolors of the Buttercup Moobloom, they all ha
 Nectar was made under the idea that cows have items that link to potion effects, the Cow (and by extension all cows) have milk, something that clears effects. The Brown Mooshroom has Suspicious Stew, of which grants a specific potion effect to you depending on what flower you feed it. The Moobloom has the Bowl of Nectar, which prevents or extends the effect that it's linked to. The reason it can do both is because I wanted to make it beneficial for both positive and negative effects.
 
 ### Why did I choose the nectar effects that I did?
-Moobloom Nectar effects were chosen based on being effects that you'd want to either prevent or extend the duration of, as well as making sure that it didn't break any balance (which is why Resistance and Slowness are generally mob effects to avoid allowing the extension of, this is because of Turtle Master).
+Moobloom Nectar effects were chosen based on being effects that you'd want to either prevent or extend the duration of, as well as making sure that it didn't break any vanilla balance.
 
 ### Resistance and Slowness and why certain effects are not great for the Bowl of Nectar
 Slowness was implemented for the mod initially for the Snowdrop under the idea that it'd help with Strays, then I realised that the Potion of the Turtle Master existed and had to scrap it.
