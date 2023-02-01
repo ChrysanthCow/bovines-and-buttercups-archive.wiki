@@ -1,8 +1,8 @@
 ## Welcome to the Bovines and Buttercups wiki!
 
-There's not a lot here at the moment, as I haven't gotten around to finishing up the documentation. 
+There's not a lot here at the moment as I haven't gotten around to finishing up the documentation. 
 
-If you have any questions, please join my [Discord](https://discord.gg/UBfEjsANNz) to ask about the mod or talk to me through any other Discord servers that we may share.
+If you have any questions please join my [Discord](https://discord.gg/UBfEjsANNz) to ask about the mod or talk to me through any other Discord servers that we may share.
 
 ## Minecraft Versions
 This is a detailed post of this mod's relations to Minecraft versions, expect this to be updated everytime a new MC version is released.
