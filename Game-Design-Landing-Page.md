@@ -9,7 +9,7 @@ Moobloom flowers are entirely new for many reasons, here's a few that I can list
 4. Other mods, it'd be a nightmare to datagen flowers for literally every flower adding mod in existence and would be far too much of a maintenance burden on myself.
 
 ### Moobloom Textures
-Moobloom textures are not simple recolours of the Buttercup Moobloom, they all have different patterns or lack of pattern in the Bird of Paradise Moobloom's case. Moobloom colors tend to be less harsh than Mooshroom ones. A Moobloom's eyes provided you're not playing with the built-in Mojang Textures resource pack match their nectar's linked effect color, more information on how to make a Moobloom texture can be found on the [[Moobloom Texture Walkthrough]] page.
+Moobloom textures are not simple recolors of the Buttercup Moobloom, they all have different patterns or lack of pattern in the Bird of Paradise Moobloom's case. Moobloom colors tend to be less harsh than Mooshroom ones. A Moobloom's eyes provided you're playing with the default textures match their nectar's linked effect color, more information on how to make a Moobloom texture can be found on the [[Moobloom Texture Walkthrough]] page.
 
 ### Why does Nectar work like it does?
 Nectar was made under the idea that cows have items that link to potion effects, the Cow (and by extension all cows) have milk, something that clears effects. The Brown Mooshroom has Suspicious Stew, of which grants a specific potion effect to you depending on what flower you feed it. The Moobloom has the Bowl of Nectar, which prevents or extends the effect that it's linked to. The reason it can do both is because I wanted to make it beneficial for both positive and negative effects.
