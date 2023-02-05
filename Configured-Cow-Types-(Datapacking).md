@@ -32,6 +32,7 @@ You are able to add your own configured cow types through adding JSON files to t
 | `bud` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flower layer on its back as a baby.
 | `color` | [[Color\|Color (Data Type)]] | | Defines a color used for this moobloom's nectar (of which is desaturated) and successful breeding particles.
 | `back_grass` | [[Back Grass\|Back Grass (Data Type)]] | `{ "texture_location": "bovinesandbuttercups:textures/entity/bovinesandbuttercups/moobloom/moobloom_grass.png", "grass_tinted": true }` | Defines a grass texture that is overlayed over this moobloom, and whether that texture is tinted like the grass of the biome that this moobloom is currently in.
+| `nectar_texture` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | If set, defines a texture for the bowl of nectar. If not set, the nectar will be handled by the mod.
 | `nectar_effect` | [[Mob Effect\|Mob Effect (Data Type)]] | *optional* | If set, this is the mob effect that is referenced for this Moobloom's nectar's Lockdown effect as well as the duration of the nectar.
 | `breeding_conditions` | [[Breeding Conditions\|Breeding Conditions (Data Type)]] | *optional* | If set, this allows you to set which blocks must be surrounding the two parents to create a baby moobloom of this type.
 
