@@ -27,7 +27,7 @@ You are able to add your own configured cow types through adding JSON files to t
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this moobloom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/moobloom/<path>.png`.
+| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this moobloom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/moobloom/<path>_moobloom.png`.
 | `flower` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flower layer on its back as an adult.
 | `bud` | [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]] | | Defines a blockstate, model location or flower type that this moobloom will use for the flower layer on its back as a baby.
 | `color` | [[Color\|Color (Data Type)]] | | Defines a color used for this moobloom's nectar (of which is desaturated) and successful breeding particles.
@@ -82,7 +82,7 @@ This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome w
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this mooshroom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/mooshroom/<path>.png`
+| `texture_location` | [[Resource Location\|Resource Location (Data Type)]] | *optional* | Defines the texture used for this mooshroom type, this value must be found within a resource pack within the file locations mentioned above. If not set, this defaults to `<namespace>:textures/entity/bovinesandbuttercups/mooshroom/<path>_mooshroom.png`
 | `mushroom` | [[Mooshroom Mushroom Type\|Mooshroom Mushroom Type (Data Type)]] | | Defines a blockstate, model location or mushroom type that this mooshroom will use for the mushroom layer on its back as an adult.
 | `color` | [[Color\|Color (Data Type)]] | *optional* | Defines a color used for this mooshroom's successful breeding particles.
 | `back_grass` | [[Back Grass\|Back Grass (Data Type)]] | `{ "texture_location": "bovinesandbuttercups:textures/entity/bovinesandbuttercups/mooshroom/mooshroom_mycelium.png", "grass_tinted": false }` | Defines a grass texture that is overlayed over this mooshroom, and whether that texture is tinted like the grass of the biome that this moobloom is currently in.
