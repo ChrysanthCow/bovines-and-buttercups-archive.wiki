@@ -12,4 +12,4 @@ A floating point number is a numerical value that may have digits on either side
   ]
 }
 ```
-This example shows a [[Color|Color (Data Type)]] consisting of 3 floats; `0.0`, `0.52`, and `1.0` for red green and blue respectively.
+This example shows a [[Color|Color (Data Type)]] consisting of 3 floats; `0.0`, `0.52`, and `1.0` for red, green, and blue respectively.
