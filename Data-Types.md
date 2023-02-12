@@ -10,6 +10,7 @@ Data types define what a field inside a JSON file accepts.
 ### Minecraft
 - [[Mob Effect\|Mob Effect (Data Type)]]
 - [[Resource Location|Resource Location (Data Type)]]
+- [[Tag Resource Location|Tag Resource Location (Data Type)]]
 
 ### Mod Specific
 - [[Back Grass\|Back Grass (Data Type)]]
