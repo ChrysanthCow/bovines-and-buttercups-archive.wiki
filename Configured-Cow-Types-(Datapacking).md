@@ -16,7 +16,7 @@ You are able to add your own configured cow types through adding JSON files to t
 |---|---|---|---|
 | `type` | [[Resource Location\|Resource Location (Data Type)]] | | Defines what cow type the configured cow type is, this affects what entities the cow type can apply to as well as the fields to add to this JSON. Acceptable types in the base mod include; `bovinesandbuttercups:moobloom`, `bovinesandbuttercups:mooshroom`
 | `loading_priority` | [[Integer\|Integer (Data Type)]] | `0` | Defines the order at which this Moobloom will load, higher values will be loaded later than lower ones.
-| `spawn_biomes` | [[Tag Resource Location\|Tag Resource Location (Data Type)]] | *optional* | Defines which biome(s) that this configured cow type will spawn in.
+| `spawn_biomes` | [[Holder\|Holder (Data Type)]] | *optional* | Defines which biome(s) that this configured cow type will spawn in.
 | `natural_spawn_weight` | [[Integer\|Integer (Data Type)]] | `0` | Determines the spawn chance `weight/total weight` when compared to other cow types of the same `type` that also apply to the current biome when selecting a random configured cow type.
 | `thunder_conversion_types` | [[Array\|Array (Data Type)]] of [[Weighted Configured Cow Type\|Weighted Configured Cow Type (Data Type)]] | *optional* | Determines what type(s) this configured cow type has the chance to swap into. `weight/total weight`. This must be the same cow type as the original cow type or else the conversion will not work.
 
