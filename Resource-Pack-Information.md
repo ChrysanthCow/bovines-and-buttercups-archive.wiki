@@ -7,3 +7,4 @@ They can also optionally be used for Nectar Bowls, although if not specified, th
 The bovinesandbuttercups directory is used within resource packs to load models for custom blocks and their blockstates, as well as for loading generic models and item models (marked by inventory) in the case of non `bovinesandbuttercups:generic` types.
 
 ### Bovinestate Schema
+TODO
