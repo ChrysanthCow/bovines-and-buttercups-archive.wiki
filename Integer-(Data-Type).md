@@ -5,8 +5,7 @@ An integer is a numerical value that is only allowed to be a whole number. See t
 ## Example
 ```
 {
-  "type": "bovinesandbuttercups:moobloom",
   "loading_priority": 1
 }
 ```
-This example is a Moobloom with a **loading priority of 1.**
+This example shows a loading priority of 1.
