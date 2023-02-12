@@ -6,3 +6,6 @@ Data types define what a field within a JSON file accepts.
 
 ### Minecraft Related
 - [[Resource Location|Resource Location (Data Type)]]
+
+### Mod Specific
+- [[Color|Color (Data Type)]]
