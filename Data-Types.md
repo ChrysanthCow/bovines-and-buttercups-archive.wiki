@@ -1,4 +1,4 @@
-Data types define what a field within a JSON file accepts.
+Data types define what a field inside a JSON file accepts.
 
 ### JSON
 - [[Array\|Array (Data Type)]]
