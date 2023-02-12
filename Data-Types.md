@@ -5,3 +5,4 @@ Data types define what a field within a JSON file accepts.
 - [[Integer|Integer (Data Type)]]
 
 ### Minecraft Related
+- [[Resource Location|Resource Location (Data Type)]]
