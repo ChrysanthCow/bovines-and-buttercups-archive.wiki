@@ -3,7 +3,7 @@ A floating point number is a numerical value that may have digits on either side
 ---
 
 ## Example
-```
+```json
 {
   "color": [
     0.0,
