@@ -1,11 +1,19 @@
 Data types define what a field within a JSON file accepts.
 
 ### JSON
+- [[Array\|Array (Data Type)]]
+- [[Boolean\|Boolean (Data Type)]]
 - [[Float|Float (Data Type)]]
 - [[Integer|Integer (Data Type)]]
 
-### Minecraft Related
+### Minecraft
+- [[Mob Effect\|Mob Effect (Data Type)]]
 - [[Resource Location|Resource Location (Data Type)]]
 
 ### Mod Specific
+- [[Back Grass\|Back Grass (Data Type)]]
+- [[Breeding Conditions\|Breeding Conditions (Data Type)]]
 - [[Color|Color (Data Type)]]
+- [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]]
+- [[Mooshroom Mushroom Type\|Mooshroom Mushroom Type (Data Type)]]
+- [[Weighted Configured Cow Type\|Weighted Configured Cow Type (Data Type)]]
