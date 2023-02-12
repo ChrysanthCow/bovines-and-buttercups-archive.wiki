@@ -8,3 +8,5 @@ The bovinesandbuttercups directory is used within resource packs to load models 
 
 ### Bovinestate Schema
 TODO
+
+### Bovinestate Types
