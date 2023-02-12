@@ -1,6 +1,7 @@
-# Data Types
 Data types define what a field within a JSON file accepts.
 
-### Basic Types
+### JSON
+- [[Float|Float (Data Type)]]
+- [[Integer|Integer (Data Type)]]
 
-### Minecraft Related Types
+### Minecraft Related
