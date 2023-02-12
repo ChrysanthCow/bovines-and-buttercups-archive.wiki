@@ -6,6 +6,7 @@ Data types define what a field inside a JSON file accepts.
 - [[Float|Float (Data Type)]]
 - [[Integer|Integer (Data Type)]]
 - [[Object\|Object (Data Type)]]
+- [[String\|String (Data Type)]]
 
 ### Minecraft
 - [[Mob Effect\|Mob Effect (Data Type)]]
