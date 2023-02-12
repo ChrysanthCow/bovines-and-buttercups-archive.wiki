@@ -9,3 +9,4 @@ An integer is a numerical value which is only allowed to be a whole number. See 
   "loading_priority": 1
 }
 ```
+This example is a Moobloom with a **loading priority of 1.**
