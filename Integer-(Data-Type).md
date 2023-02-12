@@ -3,7 +3,7 @@ An integer is a numerical value that is only allowed to be a whole number. See t
 ---
 
 ## Example
-```
+```json
 {
   "loading_priority": 1
 }
