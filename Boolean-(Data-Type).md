@@ -3,7 +3,7 @@ A boolean is a data type that is defined by either a `true` or `false` value.
 ---
 
 ## Example
-```
+```json
 {
   "can_eat_flowers": false
   "vanilla_spawning_hack": true
