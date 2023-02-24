@@ -12,9 +12,6 @@ This is a detailed post of this mod's relations to Minecraft versions, expect th
 #### Main Branch
 - 1.19.2. At least until 1.20 arrives.
 
-#### Lang PRs Go Here!
-- 1.19.3. There's a few more lang entries here than 1.19.2.
-
 #### Back/Forwardported Versions
 - 1.19.3. At least until 1.20 arrives.
 
