@@ -19,7 +19,7 @@
 
 [[Mushroom Types\|Mushroom Types (Datapacking)]]
 
-##### Conditions
+##### Condition Types
 [[Biome Condition Types]]
 
 [[Block Condition Types]]
