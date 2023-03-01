@@ -1,5 +1,10 @@
 [[Home]]
 
+# Gameplay
+[[Moobloom]]
+
+[[Bowl of Nectar]]
+
 # Design Notes
 [[Landing Page\|Game Design Landing Page]]
 
