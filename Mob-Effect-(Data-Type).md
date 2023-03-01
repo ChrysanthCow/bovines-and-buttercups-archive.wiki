@@ -1,4 +1,4 @@
-A `MobEffectInstance` which is an instance of a mob effect that is put on a `LivingEntity`.
+An [[Object|Object (Data Type)]] which depicts a `MobEffectInstance`.
 
 ### Schema
 | Field | Type | Default | Description |
