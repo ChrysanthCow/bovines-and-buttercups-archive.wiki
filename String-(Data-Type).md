@@ -14,4 +14,4 @@ A piece of text that depicts `Cool Custom Flower`
   "name": "\"Mushroom\""
 }
 ```
-A piece of text that depicts `"Mushroom"`
+A piece of text that depicts `"Mushroom"`, this includes escaped quotation marks.
