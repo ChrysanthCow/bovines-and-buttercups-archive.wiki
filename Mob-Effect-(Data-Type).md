@@ -19,4 +19,4 @@ A `MobEffectInstance` which is an instance of a mob effect that is put on a `Liv
   }
 }
 ```
-This Mob Effect is a Strength effect with a duration of 2 minutes.
+This example is a Strength effect with a duration of 2 minutes.
