@@ -1,4 +1,4 @@
-A `MobEffectInstance`, which has a linked mob effect and a duration by default.
+A `MobEffectInstance` which is an instance of a mob effect that is put on a `LivingEntity`.
 
 ### Schema
 | Field | Type | Default | Description |
