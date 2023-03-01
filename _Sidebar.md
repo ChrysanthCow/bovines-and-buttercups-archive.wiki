@@ -29,8 +29,10 @@
 [[Mushroom Types\|Mushroom Types (Datapacking)]]
 
 ### Condition Types
-[[Biome Condition Types]]
+[[Biome Condition Types|Biome Condition Types (Datapacking)]]
 
-[[Block Condition Types]]
+[[Block Condition Types|Block Condition Types (Datapacking)]]
 
-[[Entity Condition Types]]
+[[Entity Condition Types|Entity Condition Types (Datapacking)]]
+
+[[Meta Condition Types|Meta Condition Types (Datapacking)]]
