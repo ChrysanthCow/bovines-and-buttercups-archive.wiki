@@ -1,4 +1,4 @@
-A [[String|String (Data Type)]] that contains a namespace and a path which usually points to the location of a specific piece of content. These two values are separated by a `:`.
+A [[String|String (Data Type)]] that contains a namespace and a path which points to the location of a specific piece of content. These two values are separated by a `:`.
 
 ### Example
 ```json
