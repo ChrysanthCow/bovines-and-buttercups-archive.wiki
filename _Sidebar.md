@@ -1,16 +1,16 @@
 [[Home]]
 
-## Design Notes
+# Design Notes
 [[Landing Page\|Game Design Landing Page]]
 
-## Datapacking
+# Datapacking
 
-#### Resources
+## Resources
 [[Resource Pack Information]]
 
 [[Moobloom Texture Walkthrough]]
 
-### Server Data
+## Server Data
 [[Data Types]]
 
 [[Configured Cow Types\|Configured Cow Types (Datapacking)]]
@@ -19,7 +19,7 @@
 
 [[Mushroom Types\|Mushroom Types (Datapacking)]]
 
-#### Condition Types
+### Condition Types
 [[Biome Condition Types]]
 
 [[Block Condition Types]]
