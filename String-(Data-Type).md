@@ -7,3 +7,11 @@ A String is a piece of text encased by quotation marks. If there needs to be quo
 }
 ```
 A piece of text that depicts `Cool Custom Flower`
+
+
+```json
+{
+  "name": "\"Mushroom\""
+}
+```
+A piece of text that depicts `"Mushroom"`
