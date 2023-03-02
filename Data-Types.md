@@ -21,4 +21,9 @@ Data types define what a field inside a JSON file accepts.
 - [[Weighted Configured Cow Type\|Weighted Configured Cow Type (Data Type)]]
 
 ### Deprecated
+```
+Deprecated types are not meant to be used just in case any of these types are ever removed.
+```
+
+
 - [[Breeding Conditions\|Breeding Conditions (Data Type)]]
