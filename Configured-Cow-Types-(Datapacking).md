@@ -114,15 +114,19 @@ This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome w
   "color": "#9a0810",
   "can_eat_flowers": true,
   "breeding_conditions": {
-    "predicates": [
-      {
-        "blocks": [
-          "minecraft:red_glazed_terracotta",
-          "minecraft:orange_glazed_terracotta"
-        ],
-        "operation": "and"
-      }
-    ]
+    "condition": {
+      "type": "bovinesandbuttercups:blocks_in_radius",
+      "block_conditions": [
+        {
+          "type": "bovinesandbuttercups:block_location",
+          "location": "minecraft:red_glazed_terracotta"
+        }
+        {
+          "type": "bovinesandbuttercups:block_location",
+          "location": "minecraft:orange_glazed_terracotta"
+        }
+      ]
+    }
   }
 }
 ```
