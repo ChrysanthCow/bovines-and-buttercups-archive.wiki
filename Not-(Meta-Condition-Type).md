@@ -11,7 +11,7 @@ Resource Location `bovinesandbuttercups:or`
 ```json
 "condition": {
   "type": "bovinesandbuttercups:not",
-  "condition:" {
+  "condition": {
     "type": "bovinesandbuttercups:predicate",
     "predicate": "example:is_pink_daisy_moobloom"
   }
