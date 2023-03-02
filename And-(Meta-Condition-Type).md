@@ -35,4 +35,4 @@ Resource Location `bovinesandbuttercups:and`
   ]
 }
 ```
-This example checks if there is a Moss Block within an area originating at the entity with a radius of 6 and an entity that meets the `example:is_slime` predicate (located in `data/example/predicates/is_slime` is within an area originating at the entity with a radius of 6.
+This example checks if there is a Moss Block within an area originating at the entity with a radius of 6 and an entity that meets the `example:is_slime` predicate (located in `data/example/predicates/is_slime.json` is within an area originating at the entity with a radius of 6.
