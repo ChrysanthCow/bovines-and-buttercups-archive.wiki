@@ -1,0 +1,16 @@
+Either an [[Array\|Array (Data Type)]] of 3 [[Floats\|Float (Data Type)]] between 0 and 1 or a [[String\|String (Data Type)]] representing a hexadecimal #RRGGBB color value, this always starts with a `#`.
+
+### Examples
+```json
+"color": [
+  "red": 0.5,
+  "green": 0.5,
+  "blue": 0.0
+]
+```
+This example is a color value of red 128 (0.5 * 255), green 128 (0.5 * 255), and blue 0 (0.0 * 255). This outputs yellow.
+
+```json
+"color": "#ff0000"
+```
+This example is a color value of red 255 (ff = 255), green 0, and blue 0. This outputs red.
