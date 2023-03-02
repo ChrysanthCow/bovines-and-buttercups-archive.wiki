@@ -9,7 +9,7 @@ Resource Location `bovinesandbuttercups:and`
 
 ### Example
 ```json
-{
+"condition": {
   "type": "bovinesandbuttercups:and",
   "conditions": [
     {
