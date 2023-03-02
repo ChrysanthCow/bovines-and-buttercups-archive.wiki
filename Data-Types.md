@@ -15,8 +15,10 @@ Data types define what a field inside a JSON file accepts.
 
 ### Mod Specific
 - [[Back Grass\|Back Grass (Data Type)]]
-- [[Breeding Conditions\|Breeding Conditions (Data Type)]]
 - [[Color|Color (Data Type)]]
 - [[Moobloom Flower Type\|Moobloom Flower Type (Data Type)]]
 - [[Mooshroom Mushroom Type\|Mooshroom Mushroom Type (Data Type)]]
 - [[Weighted Configured Cow Type\|Weighted Configured Cow Type (Data Type)]]
+
+### Deprecated
+- [[Breeding Conditions\|Breeding Conditions (Data Type)]]
