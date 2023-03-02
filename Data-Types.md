@@ -22,7 +22,7 @@ Data types define what a field inside a JSON file accepts.
 
 ### Deprecated
 ```
-Deprecated types are not meant to be used just in case any of these types are ever removed.
+Deprecated types are not meant to be used as these may be removed at any time.
 ```
 
 
