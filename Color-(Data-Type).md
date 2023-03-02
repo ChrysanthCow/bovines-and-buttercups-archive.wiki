@@ -2,12 +2,13 @@ Either an [[Array\|Array (Data Type)]] of 3 [[Floats\|Float (Data Type)]] betwee
 
 I would suggest googling a color picker and going with the hexadecimal value if you're unsure as to how colors work.
 
+### Examples
+
 ```json
 "color": "#ff0000"
 ```
 This example is a color value of red 255 (ff = 255), green 0, and blue 0. This outputs [red](https://g.co/kgs/vX2t6N).
 
-### Examples
 ```json
 "color": [
   "red": 1.0,
