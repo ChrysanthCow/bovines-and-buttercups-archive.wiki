@@ -115,15 +115,54 @@ This example adds a Poppy Moobloom that spawns in the `minecraft:plains` biome w
   "can_eat_flowers": true,
   "breeding_conditions": {
     "condition": {
-      "type": "bovinesandbuttercups:blocks_in_radius",
-      "block_conditions": [
+      "type": "bovinesandbuttercups:or",
+      "conditions": [
         {
-          "type": "bovinesandbuttercups:block_location",
-          "location": "minecraft:red_glazed_terracotta"
-        }
+          "type": "bovinesandbuttercups:blocks_in_radius",
+          "radius": 6.0,
+          "offset": [
+            0,
+            4,
+            0
+          ],
+          "block_conditions": [
+            {
+              "type": "bovinesandbuttercups:block_location",
+              "location": "minecraft:red_glazed_terracotta"
+            },
+            {
+              "type": "bovinesandbuttercups:block_location",
+              "location": "minecraft:orange_glazed_terracotta"
+            }
+          ]
+        },
         {
-          "type": "bovinesandbuttercups:block_location",
-          "location": "minecraft:orange_glazed_terracotta"
+          "type": "bovinesandbuttercups:blocks_in_radius",
+          "radius": 6.0,
+          "offset": [
+            0,
+            4,
+            0
+          ],
+          "block_conditions": [
+            {
+              "type": "bovinesandbuttercups:or",
+              "conditions": [
+                {
+                  "type": "bovinesandbuttercups:custom_mushroom_type",
+                  "location": "test:red_truffle"
+                },
+                {
+                  "type": "bovinesandbuttercups:custom_mushroom_block_type",
+                  "location": "test:red_truffle"
+                },
+                {
+                  "type": "bovinesandbuttercups:custom_potted_mushroom_type",
+                  "location": "test:red_truffle"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
