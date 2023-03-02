@@ -28,6 +28,8 @@
 
 [[Mushroom Types\|Mushroom Types (Datapacking)]]
 
+[[Giant Mushroom Structure Guide]]
+
 ### Condition Types
 [[Biome Condition Types|Biome Condition Types (Datapacking)]]
 
