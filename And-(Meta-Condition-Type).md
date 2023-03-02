@@ -5,7 +5,7 @@ Resource Location `bovinesandbuttercups:and`
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `conditions` | [[Array|Array (Data Type)]] of [[Conditions|Meta Condition Types (Datapacking)]] | | Defines the conditions to test.
+| `conditions` | [[Array\|Array (Data Type)]] of [[Conditions\|Meta Condition Types (Datapacking)]] | | Defines the conditions to test.
 
 ### Example
 ```json
