@@ -1,6 +1,6 @@
 Either an [[Array\|Array (Data Type)]] of 3 [[Floats\|Float (Data Type)]] between 0 and 1 or a [[String\|String (Data Type)]] representing a hexadecimal #RRGGBB color value, this always starts with a `#`.
 
-I would suggest googling a color picker and going with the hexadecimal value if you're unsure as to how colors work.
+I would suggest googling a color picker and going with a hexadecimal value if you're unsure as to how colors work.
 
 ### Examples
 
