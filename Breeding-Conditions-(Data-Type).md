@@ -99,5 +99,6 @@ The `radius`, `predicates`, and `includes_associated_blocks` fields are deprecat
       }
     ]
   }
+}
 ```
 This Breeding Conditions is defined to work when the main parent entity is near the top of a Rose Bush, a Cornflower or Potted Cornflower, and a Dark Oak Wood, Dark Oak Log, Dark Oak Sapling or a Potted Dark Oak Sapling within a radius of 6.0 or if the entity is near a Hyacinth or a Potted Hyacinth within a radius of 6.0.
