@@ -23,7 +23,7 @@ Data types define what a field inside a JSON file accepts.
 
 ### Deprecated
 ```
-Deprecated types are not meant to be used as these may be removed at any time.
+Deprecated types are not meant to be used as these have been superseded by new content and may be removed at any time.
 ```
 
 - [[Block Predicate\|Block Predicate (Data Type)]]
