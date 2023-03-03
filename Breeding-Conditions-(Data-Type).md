@@ -8,8 +8,8 @@ The `radius`, `predicates`, and `includes_associated_blocks` fields are deprecat
 | Field | Type | Default | Description |
 |---|---|---|---|
 | `radius` | [[Float\|Float (Data Type)]] | `6.0` | The radius at which the `predicates` and `includes_associated_blocks` fields will check for blocks. This is a deprecated field and should be avoided.
-| `condition` | [[Entity Condition\|Entity Conditions (Datapacking)]] | *optional* | A condition to check for with the parent entity giving birth to the child. If not set, the check will be performed only on the `other_condition` field or fallback to the `predicates` and `includes_associated_blocks` fields.
-| `other_condition` | [[Entity Condition\|Entity Conditions (Datapacking)]] | *optional* | A condition to check for with the other parent. If not set, the check will be performed only on the `condition` field or fallback to the `predicates` and `includes_associated_blocks` fields.
+| `condition` | [[Entity Condition\|Entity Condition Types (Datapacking)]] | *optional* | A condition to check for with the parent entity giving birth to the child. If not set, the check will be performed only on the `other_condition` field or fallback to the `predicates` and `includes_associated_blocks` fields.
+| `other_condition` | [[Entity Condition\|Entity Condition Types (Datapacking)]] | *optional* | A condition to check for with the other parent. If not set, the check will be performed only on the `condition` field or fallback to the `predicates` and `includes_associated_blocks` fields.
 | `predicates` | [[Array\|Array (Data Type)]] [[Block Predicates\|Block Predicates (Data Type)]] | *optional* | A list of blocks to check for with an operator for each field.
 | `includes_associated_blocks` | [[Boolean\|Boolean (Data Type)]] | `true` | If using the `predicates` field, whether this Moobloom/Mooshroom's associated blocks (Flower/Potted Flower and Mushroom/Mushroom Block/Potted Mushroom respectively) should allow the baby to be set to this type.
 
