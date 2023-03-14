@@ -7,6 +7,8 @@ Resource Location `bovinesandbuttercups:constant`
 |---|---|---|---|
 | `value` | [[Boolean\|Boolean (Data Type)]] | Defines the value that this condition returns.
 
+---
+
 ### Example
 ```json
 "condition": {
