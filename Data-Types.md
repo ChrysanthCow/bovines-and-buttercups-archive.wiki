@@ -9,6 +9,7 @@ Data types define what a field inside a JSON file accepts.
 - [[String\|String (Data Type)]]
 
 ### Minecraft
+- [[Block State\|Block State (Data Type)]]
 - [[Mob Effect Instance\|Mob Effect Instance (Data Type)]]
 - [[Resource Location|Resource Location (Data Type)]]
 - [[Tag Resource Location|Tag Resource Location (Data Type)]]
