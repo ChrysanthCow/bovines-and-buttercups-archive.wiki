@@ -1,4 +1,4 @@
-Checks to see if all specified conditions are true.
+Tests to see if a block's type's resource location matches a specified resource location.
 
 Type Resource Location: `bovinesandbuttercups:block_location`
 
