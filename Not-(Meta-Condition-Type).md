@@ -7,6 +7,8 @@ Resource Location `bovinesandbuttercups:or`
 |---|---|---|---|
 | `condition` | [[Condition\|Meta Condition Types (Datapacking)]] | | Defines the condition to test.
 
+---
+
 ### Example
 ```json
 "condition": {
