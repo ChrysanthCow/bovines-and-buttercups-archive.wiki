@@ -5,7 +5,7 @@ Type Resource Location: `bovinesandbuttercups:block_location`
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `location` | [[Resource Location\|Resource Location (Data Type)]] | | Defines the block resource location to be checked.
+| `location` | [[Resource Location\|Resource Location (Data Type)]] | | Defines the block resource location to be used in checks.
 
 ---
 
