@@ -4,4 +4,5 @@ An entity condition type operates on an `Entity` and tests it against a predicat
 - [[Biome|Biome (Entity Condition Type)]]
 - [[Blocks in Radius|Blocks in Radius (Entity Condition Type)]]
 - [[Entities in Radius|Entities in Radius (Entity Condition Type)]]
+- [[Entity Type Location|Entity Type Location (Entity Condition Type)]]
 - [[Predicate|Predicate (Entity Condition Type)]]
