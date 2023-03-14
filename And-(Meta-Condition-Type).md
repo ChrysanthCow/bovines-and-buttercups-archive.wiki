@@ -1,6 +1,6 @@
 Checks to see if all specified conditions are true.
 
-Resource Location `bovinesandbuttercups:and`
+`type` Resource Location: `bovinesandbuttercups:and`
 
 ### Fields
 | Field | Type | Default | Description |
