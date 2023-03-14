@@ -1,11 +1,13 @@
 Checks to see if all specified conditions are true.
 
-`type` Resource Location: `bovinesandbuttercups:and`
+Type Resource Location: `bovinesandbuttercups:and`
 
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
 | `conditions` | [[Array\|Array (Data Type)]] of [[Conditions\|Meta Condition Types (Datapacking)]] | | Defines the conditions to test.
+
+---
 
 ### Example
 ```json
