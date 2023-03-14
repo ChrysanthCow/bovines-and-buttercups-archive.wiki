@@ -15,7 +15,7 @@ For vanilla block types, you can view their block states [here](https://minecraf
   "state": {
     "Name": "minecraft:red_mushroom_block",
     "Properties": {
-      "north": "false"
+      "north": false
     }
   }
 }
