@@ -1,4 +1,6 @@
-Tests to see if a block's type is `bovinesandbuttercups:potted_custom_flower` and if its type matches a given resource location.
+
+
+
 
 Type Resource Location: `bovinesandbuttercups:custom_potted_flower_type`
 
