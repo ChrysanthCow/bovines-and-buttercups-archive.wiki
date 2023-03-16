@@ -1,6 +1,7 @@
 Tests to see if a block's state matches a specified block state.
 
 Type Resource Location: `bovinesandbuttercups:block_state`
+
 Introduced In: 1.3.0
 
 ### Fields
