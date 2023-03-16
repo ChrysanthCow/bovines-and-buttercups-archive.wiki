@@ -15,6 +15,6 @@ Introduced In: `1.3.0`
 ```json
 "condition": {
   "type": "bovinesandbuttercups:predicate",
-  "location": "bovinesandbuttercups:has_wool"
+  "location": "bovinesandbuttercups:has_green_wool"
 }
 ```
