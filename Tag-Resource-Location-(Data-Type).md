@@ -1,4 +1,4 @@
-A data type that is an extension of the [[Resource Location|Resource Location (Data Type)]] data type that can additionally have a `#` in front of a resource location to point towards a tag's resource location instead of a specific object's resource location.
+A data type that is an extension of the [[Resource Location|Resource Location (Data Type)]] data type that can optionally have a `#` in front of a resource location to point towards a tag's resource location instead of a specific object's resource location.
 
 ### Example
 ```json
