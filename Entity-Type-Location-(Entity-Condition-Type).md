@@ -2,7 +2,7 @@ Tests to see if an entity's type's resource location matches a specified resourc
 
 Type Resource Location: `bovinesandbuttercups:entity_type_location`
 
-Introduced In: `1.3.0`
+Introduced In: `1.4.0`
 
 ### Fields
 | Field | Type | Default | Description |
