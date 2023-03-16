@@ -2,6 +2,8 @@ Returns a specified boolean.
 
 Resource Location `bovinesandbuttercups:constant`
 
+Introduced In: `1.3.0`
+
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
