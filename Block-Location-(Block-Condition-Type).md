@@ -1,7 +1,8 @@
 Tests to see if a block's type's resource location matches a specified resource location.
 
 Type Resource Location: `bovinesandbuttercups:block_location`
-Introduced In: 1.3.0
+
+Introduced In: `1.3.0`
 
 ### Fields
 | Field | Type | Default | Description |
