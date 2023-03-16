@@ -7,7 +7,7 @@ Introduced In: `1.3.0`
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `location` | [[Tag Resource Location\|Tag Resource Location (Data Type)]] | | Defines the block resource location to be used in checks.
+| `location` | [[Block Tag Resource Location\|Tag Resource Location (Data Type)]] | | Defines the block resource location to be used in checks.
 
 ---
 
