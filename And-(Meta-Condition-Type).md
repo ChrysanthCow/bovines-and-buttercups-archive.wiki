@@ -2,6 +2,8 @@ Checks to see if all specified conditions are true.
 
 Type Resource Location: `bovinesandbuttercups:and`
 
+Introduced In: `1.3.0`
+
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
