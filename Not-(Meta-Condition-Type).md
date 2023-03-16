@@ -2,6 +2,8 @@ Checks if the specified condition is false instead of true.
 
 Resource Location `bovinesandbuttercups:or`
 
+Introduced In: `1.3.0`
+
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
