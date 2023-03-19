@@ -15,6 +15,7 @@ Introduced In: `1.3.0`
 ```json
 "condition": {
   "type": "bovinesandbuttercups:predicate",
-  "location": "bovinesandbuttercups:has_green_wool"
+  "location": "example:has_green_wool"
 }
 ```
+This example checks if an entity meets the `example:has_green_wool` predicate (located in `data/example/predicates/has_green_wool.json`) 
