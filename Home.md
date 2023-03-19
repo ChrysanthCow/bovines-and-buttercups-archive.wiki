@@ -21,6 +21,7 @@ This is a detailed post of this mod's relations to Minecraft versions, expect th
 
 #### Back/Forwardported Versions
 - 1.19.3. At most until 1.20 arrives.
+- 1.19.4. At most until 1.20 arrives.
 
 #### Only on Fabric
 - 1.19/1.19.1. this is because there's not many changes between FAPI on 1.19 and 1.19.2. With Forge and QSL there are a decent amount.
