@@ -25,4 +25,4 @@ Introduced In: `1.3.0`
   ]
 }
 ```
-This example checks if there is an entity in the `minecraft:skeletons` entity type tag around this entity. The area that's tested has a radius of 6.0 originating from the entity.
+This example checks if there is an entity with a type that is in the `minecraft:skeletons` entity type tag (Located in data/minecraft/tags/entity_types/skeletons.json) around this entity. The area that's tested has a radius of 6.0 originating from the entity.
