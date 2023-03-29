@@ -7,7 +7,7 @@ Introduced In: `1.3.0`
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `biome_condition` | [[Biome Condition\|Biome Condition (Data Type)]] | | Defines the biome condition to be used in this check.
+| `biome_condition` | [[Biome Condition\|Biome Condition Types (Datapacking)]] | | Defines the biome condition to be used in this check.
 
 ---
 
