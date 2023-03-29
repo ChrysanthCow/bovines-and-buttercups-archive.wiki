@@ -15,7 +15,7 @@ Introduced In: `1.3.0`
 ```json
 "condition": {
   "type": "bovinesandbuttercups:biome_condition",
-  "biome_condition: {
+  "biome_condition": {
     "type": "bovinesandbuttercups:biome_location",
     "location": "minecraft:flower_forest"
   }
