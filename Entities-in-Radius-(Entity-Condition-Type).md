@@ -1,4 +1,4 @@
-Tests to see if any blocks within an area match each individual block condition specified.
+Tests to see if all entities within an area match each individual entity condition specified.
 
 Type Resource Location: `bovinesandbuttercups:block_in_radius`
 
@@ -7,7 +7,7 @@ Introduced In: `1.3.0`
 ### Fields
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `block_conditions` | [[Array\|Array (Data Type)]] of [[Block Conditions\|Block Condition Types (Datapacking)]] | | Defines all of the block conditions that must be individually met within the radius for this check to pass.
+| `entity_conditions` | [[Array\|Array (Data Type)]] of [[Entity Conditions\|Entity Condition Types (Datapacking)]] | | Defines all of the entity conditions that must be individually met within the radius for this check to pass.
 | `radius` | [[Float\|Float (Data Type)]] |  | Defines the radius of the area that will be checked around the entity.
 | `offset` | [[Array\|Array (Data Type)]] of [[Floats\|Float (Data Type)]] | *optional* | If set, defines the offset at which the area originates, this starts at the entity's position.
 ---
