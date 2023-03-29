@@ -1,4 +1,4 @@
-Tests to see if any blocks within an area match each individual block condition specified.
+Tests to see if all blocks within an area match each individual block condition specified.
 
 Type Resource Location: `bovinesandbuttercups:block_in_radius`
 
