@@ -16,16 +16,15 @@ This is a detailed post of this mod's relations to Minecraft versions, expect th
 
 ---
 
-#### Main Branch
-- 1.19.2. At most until 1.20 arrives.
+### Main Branch
+- 1.20.
 
-#### Back/Forwardported Versions
-- 1.19.3. At most until 1.20 arrives.
-- 1.19.4. At most until 1.20 arrives.
+### Critical Fixes Only
+- 1.19.2/3/4
 
 #### Only on Fabric
 - 1.19/1.19.1. this is because there's not many changes between FAPI on 1.19 and 1.19.2. With Forge and QSL there are a decent amount.
 
-#### Not Supported
+## Not Supported
 - 1.18.2. Probably not, we'll see how I feel.
 - Below 1.18.2. I explicitly won't be supporting these versions.
