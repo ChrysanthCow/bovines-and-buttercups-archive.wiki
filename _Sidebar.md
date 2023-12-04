@@ -1,14 +1,5 @@
 [[Home]]
 
-# Base Contents
-[[Moobloom]]
-
-[[Flowers]]
-
-[[Bowl of Nectar]]
-
-[[Ranch Structure]]
-
 # Design Notes
 [[Landing Page\|Game Design Landing Page]]
 
