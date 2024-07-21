@@ -17,10 +17,14 @@ This is a detailed post of this mod's relations to Minecraft versions, expect th
 ---
 
 ### Main Branch
-- 1.20.
+- 1.20.4
+
+### Supported
+- 1.20.1
 
 ### Critical Fixes Only
 - 1.19.2/3/4
+- 1.20.2
 
 #### Only on Fabric
 - 1.19/1.19.1. this is because there's not many changes between FAPI on 1.19 and 1.19.2. With Forge and QSL there are a decent amount.
